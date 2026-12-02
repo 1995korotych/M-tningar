@@ -57,6 +57,7 @@ compile_commands.json
 *.bak
 *.swp
 *.lck
+*.history
 
 # vcpkg
 vcpkg_installed/
